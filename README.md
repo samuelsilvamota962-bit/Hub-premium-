@@ -1,12 +1,3 @@
-local scriptUrl = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/premium_hub.lua"
-local success, err = pcall(function()
-    loadstring(game:HttpGet(scriptUrl))()
-end)
-if not success then
-    warn("[Premium Hub] Error loading via loadstring: " .. tostring(err))
-    warn("[Premium Hub] Loading local version...")
-end
-
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
 local RunService = game:GetService("RunService")
